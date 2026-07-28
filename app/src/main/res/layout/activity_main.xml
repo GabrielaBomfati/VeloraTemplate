@@ -143,11 +143,19 @@
         android:gravity="center">
 
         <Button
-            android:id="@+id/btnStartPause"
+            android:id="@+id/btnPlay"
             android:layout_width="60dp"
             android:layout_height="60dp"
             android:backgroundTint="#00D084"
             android:text="▶"
+            android:textSize="18sp" />
+
+        <Button
+            android:id="@+id/btnParar"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:backgroundTint="#00D084"
+            android:text=""
             android:textSize="18sp" />
 
         <Button
