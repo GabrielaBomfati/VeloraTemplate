@@ -144,18 +144,18 @@
 
         <Button
             android:id="@+id/btnPlay"
-            android:layout_width="60dp"
-            android:layout_height="60dp"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
             android:backgroundTint="#00D084"
             android:text="▶"
             android:textSize="18sp" />
 
         <Button
             android:id="@+id/btnParar"
-            android:layout_width="60dp"
-            android:layout_height="60dp"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
             android:backgroundTint="#00D084"
-            android:text=""
+            android:text="■"
             android:textSize="18sp" />
 
         <Button
@@ -168,14 +168,5 @@
             android:textSize="16sp" />
 
     </LinearLayout>
-
-    <TextView
-        android:id="@+id/txtStatus"
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:layout_marginTop="4dp"
-        android:text="INICIAR"
-        android:textColor="#00D084"
-        android:textSize="10sp" />
 
 </LinearLayout>
